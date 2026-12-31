@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 464384,
-    "path": "\\\\?\\C:\\github\\poiesis\\the-rocks-sandstone-heritage-terrace\\dist\\the-rocks-sandstone-heritage-terrace.10d",
+    "path": "\\/?/<workspace>/poiesis\\the-rocks-sandstone-heritage-terrace/dist\\the-rocks-sandstone-heritage-terrace.10d",
     "sha256": "f259c9338e629ba7fd76fe14622e1d56fa3afafa72ef44c35fda0d116a17bed1"
   },
   "textures": {
