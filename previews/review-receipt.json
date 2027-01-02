@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1214720,
-    "path": "\\\\?\\C:\\github\\poiesis\\the-rocks-sandstone-heritage-terrace\\dist\\the-rocks-sandstone-heritage-terrace.10d",
+    "path": "the-rocks-sandstone-heritage-terrace/dist/the-rocks-sandstone-heritage-terrace.10d",
     "sha256": "ca32b3981940319d0d0f8fcfd77d0f2a839726eb7c510b1cce03ed02bfe01ea7"
   },
   "textures": {
     "asset_key": "outputs/the-rocks-sandstone-heritage-terrace.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\the-rocks-sandstone-heritage-terrace\\dist\\the-rocks-sandstone-heritage-terrace.hmc",
+    "hmc_path": "the-rocks-sandstone-heritage-terrace/dist/the-rocks-sandstone-heritage-terrace.hmc",
     "hmc_sha256": "907dac7ab6490c870d9462544194923c2ecd7a4fc8bae8dd66ffe836cf8fa380",
     "requested": 0,
     "resident": 0
