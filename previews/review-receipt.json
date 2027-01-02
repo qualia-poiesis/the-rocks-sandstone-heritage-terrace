@@ -2,21 +2,21 @@
   "projection": {
     "active_harmonic_order": 12,
     "bounds_max": [
-      183.75,
-      36.279998779296875,
-      183.75
+      187.40870666503906,
+      38.411251068115234,
+      187.40870666503906
     ],
     "bounds_min": [
-      -183.75,
-      0.0,
-      -183.75
+      -187.40870666503906,
+      -1.7512500286102295,
+      -187.40870666503906
     ],
     "camera_aspect": 1.0,
-    "camera_distance": 735.1602172851562,
+    "camera_distance": 750.1219482421875,
     "camera_fit_margin": 1.0800000429153442,
     "camera_target": [
       0.0,
-      18.139999389648438,
+      18.329999923706055,
       0.0
     ],
     "colors": "canonical-SurfaceReading",
@@ -42,9 +42,9 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "authored",
-    "requested_camera_distance": 735.1602172851562,
+    "requested_camera_distance": 750.1219482421875,
     "screen_space_ao_available": true,
     "screen_space_ao_radius_m": 0.05000000074505806,
     "screen_space_ao_samples": 12,
@@ -52,69 +52,74 @@
     "shadows_available": true,
     "tangents": "absent-renderer-derived",
     "texture_coordinates": "absent",
-    "triangle_count": 27792,
-    "vertex_count": 14180,
+    "triangle_count": 84288,
+    "vertex_count": 42428,
     "vertical_tan_half_fov": 0.4142135679721832
   },
   "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 464384,
-    "path": "\\/?/<workspace>/poiesis\\the-rocks-sandstone-heritage-terrace/dist\\the-rocks-sandstone-heritage-terrace.10d",
-    "sha256": "f259c9338e629ba7fd76fe14622e1d56fa3afafa72ef44c35fda0d116a17bed1"
+    "bytes": 1214720,
+    "path": "\\\\?\\C:\\github\\poiesis\\the-rocks-sandstone-heritage-terrace\\dist\\the-rocks-sandstone-heritage-terrace.10d",
+    "sha256": "ca32b3981940319d0d0f8fcfd77d0f2a839726eb7c510b1cce03ed02bfe01ea7"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "asset_key": "outputs/the-rocks-sandstone-heritage-terrace.10d",
+    "auto_discovered": true,
+    "hmc_path": "\\\\?\\C:\\github\\poiesis\\the-rocks-sandstone-heritage-terrace\\dist\\the-rocks-sandstone-heritage-terrace.hmc",
+    "hmc_sha256": "907dac7ab6490c870d9462544194923c2ecd7a4fc8bae8dd66ffe836cf8fa380",
+    "requested": 0,
+    "resident": 0
   },
   "views": [
     {
-      "bytes": 241291,
-      "camera_distance_applied": 735.1602172851562,
-      "camera_distance_requested": 735.1602172851562,
+      "bytes": 685729,
+      "camera_distance_applied": 750.1219482421875,
+      "camera_distance_requested": 750.1219482421875,
       "camera_pitch": 0.2800000011920929,
       "camera_target": [
         0.0,
-        18.139999389648438,
+        18.329999923706055,
         0.0
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "c82a9e92fb10899a0714584d75d1e8a6545da6f7b3a95862d5a16a9ba9a535b7",
-      "width": 2048
+      "height": 768,
+      "sha256": "c9f04be304d698550ac7550231ed91406872f7188484b65ea7370d82cb538189",
+      "width": 768
     },
     {
-      "bytes": 158634,
-      "camera_distance_applied": 735.1602172851562,
-      "camera_distance_requested": 735.1602172851562,
+      "bytes": 673657,
+      "camera_distance_applied": 750.1219482421875,
+      "camera_distance_requested": 750.1219482421875,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
-        18.139999389648438,
+        18.329999923706055,
         0.0
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "4e79c8fbfa186c93ed3a0753f2486c79e36e61fff0e2e7588a55e3c46213a239",
-      "width": 2048
+      "height": 768,
+      "sha256": "d8289bd8501e5caf62afc3b89f1e9885b5d72f1000f21f811005c2fa19eabcda",
+      "width": 768
     },
     {
-      "bytes": 166704,
-      "camera_distance_applied": 735.1602172851562,
-      "camera_distance_requested": 735.1602172851562,
+      "bytes": 675238,
+      "camera_distance_applied": 750.1219482421875,
+      "camera_distance_requested": 750.1219482421875,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
-        18.139999389648438,
+        18.329999923706055,
         0.0
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "f7cbbf4631e26634ef6459afb33dd87fa974d9a3009a170e34ba57c85c4f1292",
-      "width": 2048
+      "height": 768,
+      "sha256": "acccb79d5a78e78e5cf5f16806bac7fbbc7a80380a64ee2e11cf846fcd3f54ea",
+      "width": 768
     }
   ]
 }
